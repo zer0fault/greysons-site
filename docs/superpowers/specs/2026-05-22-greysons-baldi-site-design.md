@@ -68,14 +68,14 @@ Baldi's sprite is displayed large and prominently at the top/center. The math pr
 - **Correct answer:** Baldi swaps to happy sprite + Framer Motion bounce animation + plays happy audio
 - **Wrong answer:** Baldi swaps to angry sprite + Framer Motion shake animation + plays angry audio, one heart is removed
 - **3rd wrong answer (Detention):** Screen flashes red, "DETENTION!" text appears large, ruler slap sound plays, Baldi's caught-you sprite shown — after 2 seconds resets to start screen
-- **Win condition (10 correct in a row):** "YOU ESCAPED!" screen with Baldi happy sprite and celebratory sound
+- **Win condition (10 correct in a row):** "YOU ESCAPED!" screen with Baldi happy sprite and celebratory sound — a "PLAY AGAIN" button resets score and lives and returns to the start screen
 
 ### State
 - `score` — number of correct answers in current run
 - `lives` — starts at 3
 - `phase` — `'start' | 'playing' | 'detention' | 'escaped'`
 - `currentQuestion` — randomly generated on each correct answer or page load
-- `baldiMood` — `'idle' | 'happy' | 'angry'`
+- `baldiMood` — `'idle' | 'happy' | 'angry' | 'caught'`
 
 ### Question Generation
 Random integers 1–10 for both operands. Subtraction problems always produce a non-negative result (larger number first). New question generated after each answer.

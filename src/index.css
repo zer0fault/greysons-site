@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Press Start 2P', monospace;
+  background-color: #1a1a1a;
+  color: #FFD700;
+  margin: 0;
+}
