@@ -34,7 +34,7 @@ export default function QuizGame({ questionGenerator = makeQA }) {
   function handleAnswer(selected) {
     if (selected === question.answer) {
       setBaldiMood('happy')
-      playSound('/sounds/baldi-happy.mp3')
+      playSound('/sounds/baldi-happy.wav')
       const next = score + 1
       setScore(next)
       if (next >= 10) {
@@ -47,11 +47,11 @@ export default function QuizGame({ questionGenerator = makeQA }) {
       }, 700)
     } else {
       setBaldiMood('angry')
-      playSound('/sounds/baldi-angry.mp3')
+      playSound('/sounds/baldi-angry.wav')
       const next = lives - 1
       setLives(next)
       if (next <= 0) {
-        playSound('/sounds/ruler-slap.mp3')
+        playSound('/sounds/ruler-slap.wav')
         setBaldiMood('caught')
         setPhase('detention')
         setTimeout(() => {
